@@ -1,0 +1,1 @@
+[Michael Kearns original idea for Gradient Boosting](https://www.cis.upenn.edu/~mkearns/papers/boostnote.pdf)
